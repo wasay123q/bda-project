@@ -1,0 +1,21 @@
+antecedent,consequent,support,confidence,lift
+Animation,Children,0.0177,0.347,6.773
+Children,Animation,0.0177,0.346,6.773
+Mystery,Thriller,0.0256,0.501,3.322
+"Drama, Thriller",Crime,0.0187,0.305,3.287
+"Drama, Mystery",Thriller,0.0106,0.471,3.119
+Adventure,Action,0.0288,0.399,3.111
+"Action, Crime",Thriller,0.0115,0.464,3.074
+Crime,Thriller,0.036,0.388,2.573
+Sci-Fi,Action,0.0207,0.33,2.573
+"Crime, Thriller",Action,0.0115,0.32,2.495
+Horror,Thriller,0.038,0.364,2.414
+"Crime, Drama",Thriller,0.0187,0.357,2.367
+Action,Thriller,0.0385,0.301,1.993
+War,Drama,0.0235,0.719,1.611
+Romance,Comedy,0.0601,0.447,1.52
+Children,Comedy,0.0204,0.398,1.354
+Romance,Drama,0.0811,0.603,1.351
+Crime,Drama,0.0522,0.563,1.262
+"Crime, Thriller",Drama,0.0187,0.518,1.161
+Fantasy,Comedy,0.0146,0.306,1.041

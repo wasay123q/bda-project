@@ -1,0 +1,149 @@
+26/11/30 09:32:24 WARN Utils: Your hostname, wasaypc resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/11/30 09:32:24 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/11/30 09:32:26 INFO SparkContext: Running Spark version 3.5.8
+26/11/30 09:32:26 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/11/30 09:32:26 INFO SparkContext: Java version 11.0.32
+26/11/30 09:32:26 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/30 09:32:26 INFO ResourceUtils: ==============================================================
+26/11/30 09:32:26 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/30 09:32:26 INFO ResourceUtils: ==============================================================
+26/11/30 09:32:26 INFO SparkContext: Submitted application: BDA-Phase7-MongoDB-Load
+26/11/30 09:32:26 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/30 09:32:26 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/11/30 09:32:27 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/30 09:32:27 INFO SecurityManager: Changing view acls to: hadoop
+26/11/30 09:32:27 INFO SecurityManager: Changing modify acls to: hadoop
+26/11/30 09:32:27 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 09:32:27 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 09:32:27 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/11/30 09:32:27 INFO Utils: Successfully started service 'sparkDriver' on port 32873.
+26/11/30 09:32:27 INFO SparkEnv: Registering MapOutputTracker
+26/11/30 09:32:27 INFO SparkEnv: Registering BlockManagerMaster
+26/11/30 09:32:27 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/30 09:32:27 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/30 09:32:27 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/30 09:32:27 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-c0b38714-cd58-41fb-8382-83555c3ef488
+26/11/30 09:32:27 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/11/30 09:32:28 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/30 09:32:28 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/30 09:32:28 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/30 09:32:28 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+26/11/30 09:32:29 INFO Configuration: resource-types.xml not found
+26/11/30 09:32:29 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/11/30 09:32:29 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (3072 MB per container)
+26/11/30 09:32:29 INFO Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
+26/11/30 09:32:29 INFO Client: Setting up container launch context for our AM
+26/11/30 09:32:29 INFO Client: Setting up the launch environment for our AM container
+26/11/30 09:32:29 INFO Client: Preparing resources for our AM container
+26/11/30 09:32:30 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/11/30 09:32:32 INFO Client: Uploading resource file:/tmp/spark-00ac73f1-3d8c-403d-8eaf-c0e9fc4c848a/__spark_libs__9484233827071825327.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796011363884_0001/__spark_libs__9484233827071825327.zip
+26/11/30 09:32:35 INFO Client: Uploading resource file:/home/hadoop/spark/python/lib/pyspark.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796011363884_0001/pyspark.zip
+26/11/30 09:32:35 INFO Client: Uploading resource file:/home/hadoop/spark/python/lib/py4j-0.10.9.7-src.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796011363884_0001/py4j-0.10.9.7-src.zip
+26/11/30 09:32:35 INFO Client: Uploading resource file:/tmp/spark-00ac73f1-3d8c-403d-8eaf-c0e9fc4c848a/__spark_conf__17195416031333391635.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796011363884_0001/__spark_conf__.zip
+26/11/30 09:32:35 INFO SecurityManager: Changing view acls to: hadoop
+26/11/30 09:32:35 INFO SecurityManager: Changing modify acls to: hadoop
+26/11/30 09:32:35 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 09:32:35 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 09:32:35 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/11/30 09:32:35 INFO Client: Submitting application application_1796011363884_0001 to ResourceManager
+26/11/30 09:32:36 INFO YarnClientImpl: Submitted application application_1796011363884_0001
+26/11/30 09:32:37 INFO Client: Application report for application_1796011363884_0001 (state: ACCEPTED)
+26/11/30 09:32:37 INFO Client: 
+	 client token: N/A
+	 diagnostics: [Mon Nov 30 09:32:36 +0500 2026] Scheduler has assigned a container for AM, waiting for AM container to be launched
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796013155815
+	 final status: UNDEFINED
+	 tracking URL: http://wasaypc.localdomain:8088/proxy/application_1796011363884_0001/
+	 user: hadoop
+26/11/30 09:32:48 INFO Client: Application report for application_1796011363884_0001 (state: RUNNING)
+26/11/30 09:32:48 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 10.255.255.254
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796013155815
+	 final status: UNDEFINED
+	 tracking URL: http://wasaypc.localdomain:8088/proxy/application_1796011363884_0001/
+	 user: hadoop
+26/11/30 09:32:48 INFO YarnClientSchedulerBackend: Application application_1796011363884_0001 has started running.
+26/11/30 09:32:48 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 46699.
+26/11/30 09:32:48 INFO NettyBlockTransferService: Server created on 10.255.255.254:46699
+26/11/30 09:32:48 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/30 09:32:48 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 46699, None)
+26/11/30 09:32:48 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:46699 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 46699, None)
+26/11/30 09:32:48 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 46699, None)
+26/11/30 09:32:48 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 46699, None)
+26/11/30 09:32:48 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> wasaypc.localdomain, PROXY_URI_BASES -> http://wasaypc.localdomain:8088/proxy/application_1796011363884_0001), /proxy/application_1796011363884_0001
+26/11/30 09:32:49 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark-client://YarnAM)
+26/11/30 09:32:57 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:42860) with ID 1,  ResourceProfileId 0
+26/11/30 09:32:57 INFO BlockManagerMasterEndpoint: Registering block manager wasaypc.localdomain:37359 with 1048.8 MiB RAM, BlockManagerId(1, wasaypc.localdomain, 37359, None)
+26/11/30 09:32:58 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:42882) with ID 2,  ResourceProfileId 0
+26/11/30 09:32:58 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.8
+26/11/30 09:32:58 INFO BlockManagerMasterEndpoint: Registering block manager wasaypc.localdomain:39935 with 1048.8 MiB RAM, BlockManagerId(2, wasaypc.localdomain, 39935, None)
+
+======================================================================
+1. Build movie documents (embedded genres array + nested stats)
+======================================================================
+Loaded 62,423 documents into movielens.movies
+Indexes: ['_id_', 'genres_1', 'stats.avg_rating_-1', 'stats.num_ratings_-1', 'year_1']
+
+======================================================================
+2. Build user documents (stats, segment, top-3 favourite genres)
+======================================================================
+Loaded 162,541 documents into movielens.users
+Indexes: ['_id_', 'favourite_genres_1', 'segment_1']
+
+======================================================================
+3. Verify
+======================================================================
+movies : 62,423 documents
+users  : 162,541 documents
+
+Sample movie document:
+{
+  "_id": 1,
+  "movieId": 1,
+  "title": "Toy Story (1995)",
+  "clean_title": "Toy Story",
+  "year": 1995,
+  "genres": [
+    "Adventure",
+    "Animation",
+    "Children",
+    "Comedy",
+    "Fantasy"
+  ],
+  "stats": {
+    "num_ratings": 57309,
+    "avg_rating": 3.894,
+    "rating_stddev": 0.922,
+    "first_rated_year": 1996,
+    "last_rated_year": 2019
+  }
+}
+
+Sample user document:
+{
+  "_id": 1,
+  "userId": 1,
+  "segment": "2. medium (50-199)",
+  "stats": {
+    "num_ratings": 70,
+    "avg_rating": 3.814,
+    "first_year": 2006,
+    "last_year": 2006
+  },
+  "favourite_genres": [
+    "Drama",
+    "Comedy",
+    "Romance"
+  ]
+}
+
+======================================================================
+PHASE 7 LOAD COMPLETE
+======================================================================

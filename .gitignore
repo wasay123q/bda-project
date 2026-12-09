@@ -1,0 +1,42 @@
+# ---------------------------------------------------------------- private
+# Course guideline document (the instructor's, not ours to publish)
+CS323_Project_Guideline_*.docx
+# Personal notes: video script, viva prep, submission checklist
+submission_notes/
+
+# ------------------------------------------------- dataset and submission
+# Raw data stays out of git (download source is in README.md)
+data_sample/
+ml-25m/
+ml-25m*.zip
+ml-25m*.md5
+*.csv.gz
+# Submission artifacts (uploaded to Google Classroom, not to git)
+CS323L_Project_*.zip
+*.mp4
+
+# -------------------------------------------------------- generated output
+# Draft charts written by code/04_spark_sql_queries.py (dashboard replaces them)
+charts/
+
+# ------------------------------------------------ Python / Jupyter / Spark
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+venv311/
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+_SUCCESS
+
+# ----------------------------------------------------------- OS / editors
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

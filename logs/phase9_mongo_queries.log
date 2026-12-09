@@ -1,0 +1,61 @@
+
+======================================================================
+recommendations collection
+======================================================================
+documents: 162537
+
+======================================================================
+M5 (RQ3): Recommendations for user 1, joined with their profile ($lookup)
+======================================================================
+user 1: favourite genres = Drama, Comedy, Romance, avg rating = 3.814
+   1. 4.37  Planet Earth II (2016)  [Documentary]
+   2. 4.32  Planet Earth (2006)  [Documentary]
+   3. 4.32  Blue Planet II (2017)  [Documentary]
+   4. 4.24  The Blue Planet (2001)  [Documentary]
+   5. 4.23  Usual Suspects, The (1995)  [Crime|Mystery|Thriller]
+   6. 4.23  Shawshank Redemption, The (1994)  [Crime|Drama]
+   7. 4.19  Lives of Others, The (Das leben der Anderen) (2006)  [Drama|Romance|Thriller]
+   8. 4.19  Band of Brothers (2001)  [Action|Drama|War]
+   9. 4.19  American Beauty (1999)  [Drama|Romance]
+  10. 4.16  Godfather, The (1972)  [Crime|Drama]
+
+======================================================================
+M6 (RQ3): Movies recommended to the most users
+======================================================================
+  126756 users  pred=4.41  Planet Earth II (2016)
+  126717 users  pred=4.39  Planet Earth (2006)
+  107511 users  pred=4.36  Band of Brothers (2001)
+   81341 users  pred=4.34  Blue Planet II (2017)
+   65258 users  pred=4.32  The Blue Planet (2001)
+   48697 users  pred=4.38  Shawshank Redemption, The (1994)
+   35911 users  pred=4.31  Godfather, The (1972)
+   33555 users  pred=4.34  Harakiri (Seppuku) (1962)
+   31554 users  pred=4.31  Schindler's List (1993)
+   30516 users  pred=4.29  Usual Suspects, The (1995)
+
+======================================================================
+M7 (RQ3): Genre mix of all recommendations (do recommendations diversify?)
+======================================================================
+  Drama        in  50.7% of recommendations
+  Documentary  in  26.1% of recommendations
+  Action       in  21.0% of recommendations
+  Crime        in  17.1% of recommendations
+  Adventure    in  15.1% of recommendations
+  War          in  14.1% of recommendations
+  Comedy       in  12.5% of recommendations
+  Romance      in  11.8% of recommendations
+  Thriller     in  11.7% of recommendations
+  Animation    in   7.2% of recommendations
+  Sci-Fi       in   5.8% of recommendations
+  Fantasy      in   5.7% of recommendations
+  Mystery      in   5.6% of recommendations
+  Children     in   2.7% of recommendations
+  IMAX         in   2.2% of recommendations
+  Horror       in   1.4% of recommendations
+  Musical      in   0.9% of recommendations
+  Film-Noir    in   0.8% of recommendations
+  Western      in   0.2% of recommendations
+
+======================================================================
+PHASE 9b QUERIES COMPLETE
+======================================================================

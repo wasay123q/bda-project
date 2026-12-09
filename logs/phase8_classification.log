@@ -1,0 +1,219 @@
+26/12/05 10:42:59 WARN Utils: Your hostname, wasaypc resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/05 10:42:59 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/12/05 10:43:03 INFO SparkContext: Running Spark version 3.5.8
+26/12/05 10:43:03 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/05 10:43:03 INFO SparkContext: Java version 11.0.32
+26/12/05 10:43:04 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/05 10:43:04 INFO ResourceUtils: ==============================================================
+26/12/05 10:43:04 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/05 10:43:04 INFO ResourceUtils: ==============================================================
+26/12/05 10:43:04 INFO SparkContext: Submitted application: BDA-Phase8-Classification
+26/12/05 10:43:04 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/05 10:43:04 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/05 10:43:04 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/05 10:43:04 INFO SecurityManager: Changing view acls to: hadoop
+26/12/05 10:43:04 INFO SecurityManager: Changing modify acls to: hadoop
+26/12/05 10:43:04 INFO SecurityManager: Changing view acls groups to: 
+26/12/05 10:43:04 INFO SecurityManager: Changing modify acls groups to: 
+26/12/05 10:43:04 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/12/05 10:43:04 INFO Utils: Successfully started service 'sparkDriver' on port 36247.
+26/12/05 10:43:05 INFO SparkEnv: Registering MapOutputTracker
+26/12/05 10:43:05 INFO SparkEnv: Registering BlockManagerMaster
+26/12/05 10:43:05 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/05 10:43:05 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/05 10:43:05 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/05 10:43:05 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-789b1c67-194a-4df7-96c7-ad39f9ef7f36
+26/12/05 10:43:05 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/12/05 10:43:05 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/05 10:43:05 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/05 10:43:05 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/05 10:43:06 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/05 10:43:07 INFO Configuration: resource-types.xml not found
+26/12/05 10:43:07 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/05 10:43:07 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (3072 MB per container)
+26/12/05 10:43:07 INFO Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
+26/12/05 10:43:07 INFO Client: Setting up container launch context for our AM
+26/12/05 10:43:07 INFO Client: Setting up the launch environment for our AM container
+26/12/05 10:43:07 INFO Client: Preparing resources for our AM container
+26/12/05 10:43:07 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/12/05 10:43:10 INFO Client: Uploading resource file:/tmp/spark-a2af2d9d-37eb-4224-9246-774f248d9429/__spark_libs__14945915840806396192.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796448981988_0001/__spark_libs__14945915840806396192.zip
+26/12/05 10:43:16 INFO Client: Uploading resource file:/home/hadoop/spark/python/lib/pyspark.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796448981988_0001/pyspark.zip
+26/12/05 10:43:16 INFO Client: Uploading resource file:/home/hadoop/spark/python/lib/py4j-0.10.9.7-src.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796448981988_0001/py4j-0.10.9.7-src.zip
+26/12/05 10:43:17 INFO Client: Uploading resource file:/tmp/spark-a2af2d9d-37eb-4224-9246-774f248d9429/__spark_conf__3378872734341917162.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796448981988_0001/__spark_conf__.zip
+26/12/05 10:43:18 INFO SecurityManager: Changing view acls to: hadoop
+26/12/05 10:43:18 INFO SecurityManager: Changing modify acls to: hadoop
+26/12/05 10:43:18 INFO SecurityManager: Changing view acls groups to: 
+26/12/05 10:43:18 INFO SecurityManager: Changing modify acls groups to: 
+26/12/05 10:43:18 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/12/05 10:43:18 INFO Client: Submitting application application_1796448981988_0001 to ResourceManager
+26/12/05 10:43:19 INFO YarnClientImpl: Submitted application application_1796448981988_0001
+26/12/05 10:43:20 INFO Client: Application report for application_1796448981988_0001 (state: ACCEPTED)
+26/12/05 10:43:20 INFO Client: 
+	 client token: N/A
+	 diagnostics: [Sat Dec 05 10:43:20 +0500 2026] Scheduler has assigned a container for AM, waiting for AM container to be launched
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796449398958
+	 final status: UNDEFINED
+	 tracking URL: http://wasaypc.localdomain:8088/proxy/application_1796448981988_0001/
+	 user: hadoop
+26/12/05 10:43:37 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> wasaypc.localdomain, PROXY_URI_BASES -> http://wasaypc.localdomain:8088/proxy/application_1796448981988_0001), /proxy/application_1796448981988_0001
+26/12/05 10:43:37 INFO Client: Application report for application_1796448981988_0001 (state: RUNNING)
+26/12/05 10:43:37 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 10.255.255.254
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796449398958
+	 final status: UNDEFINED
+	 tracking URL: http://wasaypc.localdomain:8088/proxy/application_1796448981988_0001/
+	 user: hadoop
+26/12/05 10:43:37 INFO YarnClientSchedulerBackend: Application application_1796448981988_0001 has started running.
+26/12/05 10:43:37 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 35707.
+26/12/05 10:43:37 INFO NettyBlockTransferService: Server created on 10.255.255.254:35707
+26/12/05 10:43:37 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/05 10:43:37 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 35707, None)
+26/12/05 10:43:37 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:35707 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 35707, None)
+26/12/05 10:43:37 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 35707, None)
+26/12/05 10:43:37 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 35707, None)
+26/12/05 10:43:38 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark-client://YarnAM)
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /jobs: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /jobs/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /jobs/job: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /jobs/job/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /stages: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /stages/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /stages/stage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /stages/stage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /stages/pool: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /stages/pool/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /storage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /storage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /storage/rdd: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /storage/rdd/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /environment: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /environment/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /executors: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /executors/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /executors/threadDump: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /executors/threadDump/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /executors/heapHistogram: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /executors/heapHistogram/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /static: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /api: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /jobs/job/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /stages/stage/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO ServerInfo: Adding filter to /metrics/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 10:43:38 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after waiting maxRegisteredResourcesWaitingTime: 30000000000(ns)
+
+======================================================================
+1. Label (liked = rating >= 4.0) and 80/20 train/test split
+======================================================================
+Train rows : 19,998,957
+Test rows  : 5,001,138
+Global mean rating (train) : 3.534
+Share liked (train)        : 0.498
+Test label counts          : {1.0: 2489705, 0.0: 2511433}
+Majority-class baseline accuracy (test): 0.5022
+
+======================================================================
+2. Build features from TRAINING data only (no test leakage)
+======================================================================
+Feature rows: train 19,998,957  test 5,001,138
+26/12/05 10:48:50 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+
+Feature summary (train):
+summary                     mean                  min                 max
+u_avg          3.533892392490711                  0.5                 5.0
+u_std          0.914982257699052                  0.0                2.25
+u_like_rate   0.4981812801536597                  0.0                 1.0
+u_log_n       5.5064054105794265   2.0794415416798357  10.154985297346865
+m_avg_s       3.5385976651461197   1.0555856124993692   4.490544676773889
+m_like_s       0.500310274424892  0.02496502461834154  0.8995434637571371
+m_std         0.9502429749479167                  0.0                2.25
+m_log_n        8.588788594144155   0.6931471805599453  11.083910216401804
+release_year  1994.2972879535669               1874.0              2019.0
+movie_age     13.705728753754508                  0.0               145.0
+num_genres     2.711337146232176                  0.0                10.0
+genre_match   1.1711463252808634                  0.0                 3.0
+
+======================================================================
+3. Train and evaluate: LogisticRegression
+======================================================================
+26/12/05 10:50:25 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.JNIBLAS
+26/12/05 10:52:48 WARN BlockManager: Asked to remove block broadcast_79, which does not exist
+26/12/05 10:53:25 WARN BlockManager: Asked to remove block broadcast_97_piece0, which does not exist
+Training time: 309 s
+Accuracy  : 0.7195   (majority baseline 0.5022)
+Precision : 0.7165   (of predicted 'liked', share truly liked)
+Recall    : 0.7222   (of truly liked, share found)
+F1        : 0.7194
+AUC (ROC) : 0.7947
+Confusion matrix (rows = actual, cols = predicted):
+               pred 0      pred 1
+  actual 0  1,799,920    711,513
+  actual 1    691,528  1,798,177
+
+Feature coefficients:
+  u_like_rate    +4.3108
+  m_like_s       +2.4018
+  m_avg_s        +1.0396
+  m_std          +0.5626
+  genre_match    +0.3130
+  u_avg          +0.2335
+  u_std          +0.1860
+  u_log_n        +0.1116
+  num_genres     -0.0669
+  m_log_n        -0.0214
+  movie_age      -0.0143
+  release_year   -0.0135
+
+Model saved -> hdfs:///bda_project/movielens/models/like_classifier_logisticregression
+
+======================================================================
+3. Train and evaluate: RandomForest
+======================================================================
+Training time: 942 s
+Accuracy  : 0.7186   (majority baseline 0.5022)
+Precision : 0.7098   (of predicted 'liked', share truly liked)
+Recall    : 0.7354   (of truly liked, share found)
+F1        : 0.7224
+AUC (ROC) : 0.7887
+Confusion matrix (rows = actual, cols = predicted):
+               pred 0      pred 1
+  actual 0  1,762,925    748,508
+  actual 1    658,728  1,830,977
+
+Feature importances:
+  u_like_rate    +0.4016
+  m_like_s       +0.2938
+  u_avg          +0.1328
+  m_avg_s        +0.1254
+  m_std          +0.0174
+  m_log_n        +0.0113
+  genre_match    +0.0078
+  u_log_n        +0.0054
+  u_std          +0.0032
+  movie_age      +0.0009
+  release_year   +0.0005
+  num_genres     +0.0001
+
+Model saved -> hdfs:///bda_project/movielens/models/like_classifier_randomforest
+
+======================================================================
+4. Model comparison (test set)
+======================================================================
+             model  accuracy  precision  recall     f1    auc  train_seconds
+LogisticRegression    0.7195     0.7165  0.7222 0.7194 0.7947            309
+      RandomForest    0.7186     0.7098  0.7354 0.7224 0.7887            942
+
+Majority-class baseline accuracy: 0.5022
+
+Results saved to /mnt/e/BDA proje/results/6a_*.csv
+
+======================================================================
+PHASE 8 (CLASSIFICATION) COMPLETE
+======================================================================

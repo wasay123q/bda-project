@@ -1,0 +1,3 @@
+model,tn,fp,fn,tp
+LogisticRegression,1799920,711513,691528,1798177
+RandomForest,1762925,748508,658728,1830977

@@ -1,0 +1,232 @@
+26/12/05 13:20:17 WARN Utils: Your hostname, wasaypc resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/05 13:20:17 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/12/05 13:20:20 INFO SparkContext: Running Spark version 3.5.8
+26/12/05 13:20:20 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/05 13:20:20 INFO SparkContext: Java version 11.0.32
+26/12/05 13:20:20 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/05 13:20:20 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+26/12/05 13:20:20 INFO ResourceUtils: ==============================================================
+26/12/05 13:20:20 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/05 13:20:20 INFO ResourceUtils: ==============================================================
+26/12/05 13:20:20 INFO SparkContext: Submitted application: BDA-Phase9-ALS-Recommendations
+26/12/05 13:20:20 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/05 13:20:20 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/05 13:20:20 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/05 13:20:20 INFO SecurityManager: Changing view acls to: hadoop
+26/12/05 13:20:20 INFO SecurityManager: Changing modify acls to: hadoop
+26/12/05 13:20:20 INFO SecurityManager: Changing view acls groups to: 
+26/12/05 13:20:20 INFO SecurityManager: Changing modify acls groups to: 
+26/12/05 13:20:20 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/12/05 13:20:21 INFO Utils: Successfully started service 'sparkDriver' on port 44001.
+26/12/05 13:20:21 INFO SparkEnv: Registering MapOutputTracker
+26/12/05 13:20:21 INFO SparkEnv: Registering BlockManagerMaster
+26/12/05 13:20:21 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/05 13:20:21 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/05 13:20:21 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/05 13:20:21 INFO DiskBlockManager: Created local directory at /home/hadoop/spark_tmp/blockmgr-3a496ed3-0332-48e5-adcc-eca530465824
+26/12/05 13:20:21 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/12/05 13:20:21 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/05 13:20:21 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/05 13:20:21 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/05 13:20:22 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/05 13:20:22 INFO Configuration: resource-types.xml not found
+26/12/05 13:20:22 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/05 13:20:22 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (3072 MB per container)
+26/12/05 13:20:22 INFO Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
+26/12/05 13:20:22 INFO Client: Setting up container launch context for our AM
+26/12/05 13:20:22 INFO Client: Setting up the launch environment for our AM container
+26/12/05 13:20:22 INFO Client: Preparing resources for our AM container
+26/12/05 13:20:22 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/12/05 13:20:25 INFO Client: Uploading resource file:/home/hadoop/spark_tmp/spark-e3d22be7-eab7-42ba-88a1-758d65a89fe9/__spark_libs__12817547320837662608.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796456883257_0002/__spark_libs__12817547320837662608.zip
+26/12/05 13:20:27 INFO Client: Uploading resource file:/home/hadoop/spark/python/lib/pyspark.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796456883257_0002/pyspark.zip
+26/12/05 13:20:27 INFO Client: Uploading resource file:/home/hadoop/spark/python/lib/py4j-0.10.9.7-src.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796456883257_0002/py4j-0.10.9.7-src.zip
+26/12/05 13:20:28 INFO Client: Uploading resource file:/home/hadoop/spark_tmp/spark-e3d22be7-eab7-42ba-88a1-758d65a89fe9/__spark_conf__246424934123847811.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796456883257_0002/__spark_conf__.zip
+26/12/05 13:20:28 INFO SecurityManager: Changing view acls to: hadoop
+26/12/05 13:20:28 INFO SecurityManager: Changing modify acls to: hadoop
+26/12/05 13:20:28 INFO SecurityManager: Changing view acls groups to: 
+26/12/05 13:20:28 INFO SecurityManager: Changing modify acls groups to: 
+26/12/05 13:20:28 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/12/05 13:20:28 INFO Client: Submitting application application_1796456883257_0002 to ResourceManager
+26/12/05 13:20:28 INFO YarnClientImpl: Submitted application application_1796456883257_0002
+26/12/05 13:20:29 INFO Client: Application report for application_1796456883257_0002 (state: ACCEPTED)
+26/12/05 13:20:29 INFO Client: 
+	 client token: N/A
+	 diagnostics: AM container is launched, waiting for AM container to Register with RM
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796458828331
+	 final status: UNDEFINED
+	 tracking URL: http://wasaypc.localdomain:8088/proxy/application_1796456883257_0002/
+	 user: hadoop
+26/12/05 13:20:35 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> wasaypc.localdomain, PROXY_URI_BASES -> http://wasaypc.localdomain:8088/proxy/application_1796456883257_0002), /proxy/application_1796456883257_0002
+26/12/05 13:20:35 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark-client://YarnAM)
+26/12/05 13:20:35 INFO Client: Application report for application_1796456883257_0002 (state: RUNNING)
+26/12/05 13:20:35 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 10.255.255.254
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796458828331
+	 final status: UNDEFINED
+	 tracking URL: http://wasaypc.localdomain:8088/proxy/application_1796456883257_0002/
+	 user: hadoop
+26/12/05 13:20:35 INFO YarnClientSchedulerBackend: Application application_1796456883257_0002 has started running.
+26/12/05 13:20:35 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 38017.
+26/12/05 13:20:35 INFO NettyBlockTransferService: Server created on 10.255.255.254:38017
+26/12/05 13:20:35 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/05 13:20:35 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 38017, None)
+26/12/05 13:20:35 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:38017 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 38017, None)
+26/12/05 13:20:35 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 38017, None)
+26/12/05 13:20:35 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 38017, None)
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /jobs: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /jobs/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /jobs/job: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /jobs/job/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /stages: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /stages/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /stages/stage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /stages/stage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /stages/pool: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /stages/pool/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /storage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /storage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /storage/rdd: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /storage/rdd/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /environment: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /environment/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /executors: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /executors/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /executors/threadDump: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /executors/threadDump/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /executors/heapHistogram: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /executors/heapHistogram/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /static: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /api: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /jobs/job/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /stages/stage/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:35 INFO ServerInfo: Adding filter to /metrics/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 13:20:42 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:54534) with ID 1,  ResourceProfileId 0
+26/12/05 13:20:42 INFO BlockManagerMasterEndpoint: Registering block manager wasaypc.localdomain:46211 with 1048.8 MiB RAM, BlockManagerId(1, wasaypc.localdomain, 46211, None)
+26/12/05 13:20:43 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:54564) with ID 2,  ResourceProfileId 0
+26/12/05 13:20:43 INFO BlockManagerMasterEndpoint: Registering block manager wasaypc.localdomain:42351 with 1048.8 MiB RAM, BlockManagerId(2, wasaypc.localdomain, 42351, None)
+26/12/05 13:20:43 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.8
+
+======================================================================
+1. Serving model: movies with >= 500 ratings, rank=10, regParam=0.1
+======================================================================
+Eligible movies : 5,386
+Ratings used    : 23,270,961 (93.1% of all ratings)
+Model saved -> hdfs:///bda_project/movielens/models/als_serving
+
+======================================================================
+2. Top-10 unseen recommendations per user
+======================================================================
+
+======================================================================
+3. Recommendation coverage and quality checks
+======================================================================
+Users with recommendations     : 162,537 of 162,541
+Users with a full top-10        : 162,514
+Distinct movies recommended    : 1,716 of 5,386 eligible (31.9% catalog coverage)
+Median popularity of a rec     : 1,800 ratings
+
+======================================================================
+4. Examples: what users loved vs what ALS recommends
+======================================================================
+
+User 1 - top-rated movies:
++------+--------------------------------------+-------------------------------------------+
+|rating|                           clean_title|                                     genres|
++------+--------------------------------------+-------------------------------------------+
+|   5.0|          City of God (Cidade de Deus)|[Action, Adventure, Crime, Drama, Thriller]|
+|   5.0|                        Dolce Vita, La|                                    [Drama]|
+|   5.0|                                 Dolls|                           [Drama, Romance]|
+|   5.0| Eternal Sunshine of the Spotless Mind|                   [Drama, Romance, Sci-Fi]|
+|   5.0|               Idiots, The (Idioterne)|                            [Comedy, Drama]|
+|   5.0|In the Mood For Love (Fa yeung nin wa)|                           [Drama, Romance]|
++------+--------------------------------------+-------------------------------------------+
+only showing top 6 rows
+
+User 1 - ALS recommendations:
++---+----------------+--------------------------------------------+----+--------------------------+
+| rk|predicted_rating|                                 clean_title|year|                    genres|
++---+----------------+--------------------------------------------+----+--------------------------+
+|  1|           4.374|                             Planet Earth II|2016|             [Documentary]|
+|  2|           4.319|                                Planet Earth|2006|             [Documentary]|
+|  3|           4.315|                              Blue Planet II|2017|             [Documentary]|
+|  4|           4.235|                             The Blue Planet|2001|             [Documentary]|
+|  5|            4.23|                         Usual Suspects, The|1995|[Crime, Mystery, Thriller]|
+|  6|           4.228|                   Shawshank Redemption, The|1994|            [Crime, Drama]|
+|  7|           4.194|Lives of Others, The (Das leben der Anderen)|2006|[Drama, Romance, Thriller]|
+|  8|           4.189|                            Band of Brothers|2001|      [Action, Drama, War]|
+|  9|           4.186|                             American Beauty|1999|          [Drama, Romance]|
+| 10|           4.161|                              Godfather, The|1972|            [Crime, Drama]|
++---+----------------+--------------------------------------------+----+--------------------------+
+
+
+User 100 - top-rated movies:
++------+-------------------------------+-------------------------+
+|rating|                    clean_title|                   genres|
++------+-------------------------------+-------------------------+
+|   5.0|          Boot, Das (Boat, The)|     [Action, Drama, War]|
+|   5.0|             Breaking the Waves|         [Drama, Mystery]|
+|   5.0|                       Dead Man|[Drama, Mystery, Western]|
+|   5.0|                  Donnie Brasco|           [Crime, Drama]|
+|   5.0|One Flew Over the Cuckoo's Nest|                  [Drama]|
+|   5.0|                    Sling Blade|                  [Drama]|
++------+-------------------------------+-------------------------+
+only showing top 6 rows
+
+User 100 - ALS recommendations:
++---+----------------+--------------------------------------------+----+--------------------------+
+| rk|predicted_rating|                                 clean_title|year|                    genres|
++---+----------------+--------------------------------------------+----+--------------------------+
+|  1|            4.29|                             Planet Earth II|2016|             [Documentary]|
+|  2|            4.24|                                Planet Earth|2006|             [Documentary]|
+|  3|           4.192|                          Harakiri (Seppuku)|1962|                   [Drama]|
+|  4|           4.184|                    Decalogue, The (Dekalog)|1989|   [Crime, Drama, Romance]|
+|  5|           4.157|                                  Casablanca|1942|          [Drama, Romance]|
+|  6|            4.15|             World of Apu, The (Apur Sansar)|1959|                   [Drama]|
+|  7|           4.146|                                 Rear Window|1954|       [Mystery, Thriller]|
+|  8|           4.141|Lives of Others, The (Das leben der Anderen)|2006|[Drama, Romance, Thriller]|
+|  9|           4.138|                             The Blue Planet|2001|             [Documentary]|
+| 10|           4.136|     Best of Youth, The (La meglio gioventù)|2003|                   [Drama]|
++---+----------------+--------------------------------------------+----+--------------------------+
+
+
+User 5000 - top-rated movies:
++------+---------------------+--------------------------------+
+|rating|          clean_title|                          genres|
++------+---------------------+--------------------------------+
+|   5.0|      Michael Collins|                         [Drama]|
+|   5.0|Sense and Sensibility|                [Drama, Romance]|
+|   4.0|        Birdcage, The|                        [Comedy]|
+|   4.0|            City Hall|               [Drama, Thriller]|
+|   4.0|   Courage Under Fire|     [Action, Crime, Drama, War]|
+|   4.0|                Fargo|[Comedy, Crime, Drama, Thriller]|
++------+---------------------+--------------------------------+
+only showing top 6 rows
+
+User 5000 - ALS recommendations:
++---+----------------+-----------------------------------+----+-----------------------------+
+| rk|predicted_rating|                        clean_title|year|                       genres|
++---+----------------+-----------------------------------+----+-----------------------------+
+|  1|           4.332|          Shawshank Redemption, The|1994|               [Crime, Drama]|
+|  2|           4.328|                   Schindler's List|1993|                 [Drama, War]|
+|  3|           4.104|                    Planet Earth II|2016|                [Documentary]|
+|  4|           4.098|                       Planet Earth|2006|                [Documentary]|
+|  5|           4.091|Life Is Beautiful (La Vita è bella)|1997|[Comedy, Drama, Romance, War]|
+|  6|            4.08|                     Godfather, The|1972|               [Crime, Drama]|
+|  7|            4.07|                   Band of Brothers|2001|         [Action, Drama, War]|
+|  8|            4.06|                Usual Suspects, The|1995|   [Crime, Mystery, Thriller]|
+|  9|           4.034|              To Kill a Mockingbird|1962|                      [Drama]|
+| 10|           4.024|                     Blue Planet II|2017|                [Documentary]|
++---+----------------+-----------------------------------+----+-----------------------------+
+
+
+======================================================================
+PHASE 9 (RECOMMENDATIONS) COMPLETE
+======================================================================

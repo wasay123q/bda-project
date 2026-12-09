@@ -1,0 +1,2 @@
+rank,regParam,maxIter,test_rmse,test_rmse_clipped,test_mae,baseline_global_rmse,baseline_movie_avg_rmse,test_predicted,test_total,train_seconds
+10,0.05,10,0.7927,0.7925,0.6108,1.061,0.9604,4998411,5001138,119

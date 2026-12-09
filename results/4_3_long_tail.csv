@@ -1,0 +1,10 @@
+metric,value
+movies_in_catalog,62423.0
+movies_with_ratings,59047.0
+movies_never_rated,3376.0
+top_1pct_movies_share_of_ratings_pct,47.59
+top_10pct_movies_share_of_ratings_pct,94.02
+median_ratings_per_movie,6.0
+movies_with_lt_10_ratings,34717.0
+movies_with_exactly_1_rating,10298.0
+max_ratings_single_movie,81491.0

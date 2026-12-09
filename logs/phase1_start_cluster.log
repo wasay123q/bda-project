@@ -1,0 +1,56 @@
+=== Phase 1: start cluster  (2026-11-26 19:46:52) ===
+
+$ start-dfs.sh
+Starting namenodes on [localhost]
+Starting datanodes
+Starting secondary namenodes [wasaypc]
+2026-11-26 19:47:15,712 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+$ start-yarn.sh
+Starting resourcemanager
+Starting nodemanagers
+
+$ hdfs dfsadmin -safemode wait
+2026-11-26 19:47:29,861 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Safe mode is OFF
+
+$ jps
+944 SecondaryNameNode
+610 NameNode
+1731 Jps
+1316 NodeManager
+724 DataNode
+1198 ResourceManager
+
+$ hdfs dfsadmin -report | head -20
+Configured Capacity: 1081101176832 (1006.85 GB)
+Present Capacity: 1019193638912 (949.20 GB)
+DFS Remaining: 1019193606144 (949.20 GB)
+DFS Used: 32768 (32 KB)
+DFS Used%: 0.00%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+
+$ yarn node -list -showDetails
+Total Nodes:1
+         Node-Id	     Node-State	Node-Http-Address	Number-of-Running-Containers
+wasaypc.localdomain:37753	        RUNNING	wasaypc.localdomain:8042	                           0
+Detailed Node Information :
+	Configured Resources : <memory:6144, vCores:8>
+	Allocated Resources : <memory:0, vCores:0>
+	Resource Utilization by Node : PMem:2188 MB, VMem:2188 MB, VCores:3.04
+	Resource Utilization by Containers : PMem:0 MB, VMem:0 MB, VCores:0.0
+	Node-Labels : 

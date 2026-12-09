@@ -1,0 +1,77 @@
+
+======================================================================
+Collections and document counts
+======================================================================
+movies: 62423   users: 162541
+
+======================================================================
+M1 (RQ2): Best-rated popular Sci-Fi movies (>= 10,000 ratings, avg >= 4.0)
+======================================================================
+  4.156   38895  Inception (2010)
+  4.154   72674  Matrix, The (1999)
+  4.144   57361  Star Wars: Episode V - The Empire Strikes Back (1980)
+  4.120   68717  Star Wars: Episode IV - A New Hope (1977)
+  4.116   36702  Blade Runner (1982)
+  4.098   22634  Interstellar (2014)
+  4.093   22943  Prestige, The (2006)
+  4.066   33225  Eternal Sunshine of the Spotless Mind (2004)
+  4.056   36357  Alien (1979)
+  4.033   16489  The Martian (2015)
+
+======================================================================
+M2 (RQ2): Genre ranking by typical movie quality (movies with >= 100 ratings)
+======================================================================
+  Film-Noir    movies=  109  avg_movie_rating=3.743  ratings=242470
+  Documentary  movies=  443  avg_movie_rating=3.659  ratings=272234
+  War          movies=  428  avg_movie_rating=3.550  ratings=1247196
+  Drama        movies= 4956  avg_movie_rating=3.466  ratings=10712072
+  Western      movies=  196  avg_movie_rating=3.406  ratings=472666
+  Animation    movies=  509  avg_movie_rating=3.386  ratings=1597147
+  Mystery      movies=  653  avg_movie_rating=3.383  ratings=1983297
+  Romance      movies= 1706  avg_movie_rating=3.371  ratings=4425080
+  Musical      movies=  368  avg_movie_rating=3.370  ratings=949434
+  Crime        movies= 1288  avg_movie_rating=3.365  ratings=4139395
+  IMAX         movies=  159  avg_movie_rating=3.277  ratings=1061990
+  Thriller     movies= 2138  avg_movie_rating=3.247  ratings=6683080
+  Fantasy      movies=  742  avg_movie_rating=3.233  ratings=2804822
+  Adventure    movies= 1260  avg_movie_rating=3.220  ratings=5795855
+  Comedy       movies= 3648  avg_movie_rating=3.194  ratings=8760482
+  Action       movies= 1801  avg_movie_rating=3.158  ratings=7383899
+  Sci-Fi       movies=  944  avg_movie_rating=3.155  ratings=4289438
+  Children     movies=  660  avg_movie_rating=3.079  ratings=2097733
+  Horror       movies= 1092  avg_movie_rating=2.967  ratings=1831009
+
+======================================================================
+M3 (RQ1): Most common favourite genres per user segment
+======================================================================
+  1. light (20-49)     users= 59872  Drama 48.9%, Action 15.6%, Comedy 15.6%
+  2. medium (50-199)   users= 69397  Drama 56.7%, Action 15.7%, Comedy 14.3%
+  3. heavy (200-999)   users= 30399  Drama 65.3%, Comedy 15.4%, Action 13.5%
+  4. super (1000+)     users=  2674  Drama 80.2%, Comedy 11.3%, Action 6.4%
+
+======================================================================
+M4 (RQ3): Profile lookup of the most active user + index usage check
+======================================================================
+{
+  _id: 72315,
+  userId: 72315,
+  segment: '4. super (1000+)',
+  stats: {
+    num_ratings: 32202,
+    avg_rating: 3.081,
+    first_year: 2015,
+    last_year: 2019
+  },
+  favourite_genres: [
+    'Drama',
+    'Comedy',
+    'Documentary'
+  ]
+}
+
+Index check for { genres: "Film-Noir", avg >= 4.0 }:
+  returned=20  keys_examined=353  docs_examined=353  (collection has 62423 docs)  time=5 ms
+
+======================================================================
+PHASE 7 QUERIES COMPLETE
+======================================================================

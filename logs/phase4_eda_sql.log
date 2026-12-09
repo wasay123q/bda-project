@@ -1,0 +1,420 @@
+26/11/26 20:20:46 WARN Utils: Your hostname, wasaypc resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/11/26 20:20:46 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/11/26 20:20:49 INFO SparkContext: Running Spark version 3.5.8
+26/11/26 20:20:49 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/11/26 20:20:49 INFO SparkContext: Java version 11.0.32
+26/11/26 20:20:49 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/26 20:20:49 INFO ResourceUtils: ==============================================================
+26/11/26 20:20:49 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/26 20:20:49 INFO ResourceUtils: ==============================================================
+26/11/26 20:20:49 INFO SparkContext: Submitted application: BDA-Phase4-EDA-SQL
+26/11/26 20:20:49 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/26 20:20:49 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/11/26 20:20:49 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/26 20:20:50 INFO SecurityManager: Changing view acls to: hadoop
+26/11/26 20:20:50 INFO SecurityManager: Changing modify acls to: hadoop
+26/11/26 20:20:50 INFO SecurityManager: Changing view acls groups to: 
+26/11/26 20:20:50 INFO SecurityManager: Changing modify acls groups to: 
+26/11/26 20:20:50 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/11/26 20:20:50 INFO Utils: Successfully started service 'sparkDriver' on port 38379.
+26/11/26 20:20:50 INFO SparkEnv: Registering MapOutputTracker
+26/11/26 20:20:50 INFO SparkEnv: Registering BlockManagerMaster
+26/11/26 20:20:50 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/26 20:20:50 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/26 20:20:50 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/26 20:20:50 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-9af073fa-58a4-4c2b-9368-27e224cf485b
+26/11/26 20:20:50 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/11/26 20:20:50 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/26 20:20:51 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/26 20:20:51 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/26 20:20:51 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+26/11/26 20:20:52 INFO Configuration: resource-types.xml not found
+26/11/26 20:20:52 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/11/26 20:20:52 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (3072 MB per container)
+26/11/26 20:20:52 INFO Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
+26/11/26 20:20:52 INFO Client: Setting up container launch context for our AM
+26/11/26 20:20:52 INFO Client: Setting up the launch environment for our AM container
+26/11/26 20:20:52 INFO Client: Preparing resources for our AM container
+26/11/26 20:20:52 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/11/26 20:20:56 INFO Client: Uploading resource file:/tmp/spark-cfe7ec35-6390-43b1-9375-7d8629042def/__spark_libs__16177945976334410810.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1795704494494_0002/__spark_libs__16177945976334410810.zip
+26/11/26 20:20:58 INFO Client: Uploading resource file:/home/hadoop/spark/python/lib/pyspark.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1795704494494_0002/pyspark.zip
+26/11/26 20:20:58 INFO Client: Uploading resource file:/home/hadoop/spark/python/lib/py4j-0.10.9.7-src.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1795704494494_0002/py4j-0.10.9.7-src.zip
+26/11/26 20:20:59 INFO Client: Uploading resource file:/tmp/spark-cfe7ec35-6390-43b1-9375-7d8629042def/__spark_conf__12295647470370100697.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1795704494494_0002/__spark_conf__.zip
+26/11/26 20:21:00 INFO SecurityManager: Changing view acls to: hadoop
+26/11/26 20:21:00 INFO SecurityManager: Changing modify acls to: hadoop
+26/11/26 20:21:00 INFO SecurityManager: Changing view acls groups to: 
+26/11/26 20:21:00 INFO SecurityManager: Changing modify acls groups to: 
+26/11/26 20:21:00 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/11/26 20:21:00 INFO Client: Submitting application application_1795704494494_0002 to ResourceManager
+26/11/26 20:21:00 INFO YarnClientImpl: Submitted application application_1795704494494_0002
+26/11/26 20:21:01 INFO Client: Application report for application_1795704494494_0002 (state: ACCEPTED)
+26/11/26 20:21:01 INFO Client: 
+	 client token: N/A
+	 diagnostics: AM container is launched, waiting for AM container to Register with RM
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1795706460301
+	 final status: UNDEFINED
+	 tracking URL: http://wasaypc.localdomain:8088/proxy/application_1795704494494_0002/
+	 user: hadoop
+26/11/26 20:21:11 INFO Client: Application report for application_1795704494494_0002 (state: RUNNING)
+26/11/26 20:21:11 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 10.255.255.254
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1795706460301
+	 final status: UNDEFINED
+	 tracking URL: http://wasaypc.localdomain:8088/proxy/application_1795704494494_0002/
+	 user: hadoop
+26/11/26 20:21:11 INFO YarnClientSchedulerBackend: Application application_1795704494494_0002 has started running.
+26/11/26 20:21:11 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 34097.
+26/11/26 20:21:11 INFO NettyBlockTransferService: Server created on 10.255.255.254:34097
+26/11/26 20:21:11 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/26 20:21:11 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 34097, None)
+26/11/26 20:21:11 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:34097 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 34097, None)
+26/11/26 20:21:11 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 34097, None)
+26/11/26 20:21:11 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 34097, None)
+26/11/26 20:21:11 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> wasaypc.localdomain, PROXY_URI_BASES -> http://wasaypc.localdomain:8088/proxy/application_1795704494494_0002), /proxy/application_1795704494494_0002
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /jobs: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /jobs/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /jobs/job: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /jobs/job/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /stages: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /stages/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /stages/stage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /stages/stage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /stages/pool: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /stages/pool/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /storage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /storage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /storage/rdd: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /storage/rdd/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /environment: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /environment/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /executors: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /executors/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /executors/threadDump: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /executors/threadDump/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /executors/heapHistogram: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /executors/heapHistogram/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /static: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /api: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /jobs/job/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /stages/stage/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO ServerInfo: Adding filter to /metrics/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:21:12 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark-client://YarnAM)
+26/11/26 20:21:20 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:53066) with ID 1,  ResourceProfileId 0
+26/11/26 20:21:20 INFO BlockManagerMasterEndpoint: Registering block manager wasaypc.localdomain:39067 with 1048.8 MiB RAM, BlockManagerId(1, wasaypc.localdomain, 39067, None)
+26/11/26 20:21:21 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after waiting maxRegisteredResourcesWaitingTime: 30000000000(ns)
+26/11/26 20:21:21 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:58504) with ID 2,  ResourceProfileId 0
+
+======================================================================
+DATASET OVERVIEW
+======================================================================
+Ratings              : 25,000,095
+Users                : 162,541
+Movies (catalog)     : 62,423
+Movies with ratings  : 59,047
+User-movie matrix    : 99.740% empty (sparsity)
+
+======================================================================
+STAGE 4.1  Rating value distribution
+======================================================================
+ rating   count  share_pct
+    0.5  393068       1.57
+    1.0  776815       3.11
+    1.5  399490       1.60
+    2.0 1640868       6.56
+    2.5 1262797       5.05
+    3.0 4896928      19.59
+    3.5 3177318      12.71
+    4.0 6639798      26.56
+    4.5 2200539       8.80
+    5.0 3612474      14.45
+
+mean = 3.534   median = 3.5   std dev = 1.061
+Half-star ratings = 29.7% of all ratings
+  table -> /mnt/e/BDA proje/results/4_1_rating_distribution.csv
+  chart -> /mnt/e/BDA proje/charts/01_rating_distribution.png
+
+======================================================================
+STAGE 4.2  Ratings volume and average rating per year
+======================================================================
+SELECT rating_year,
+       COUNT(*)               AS num_ratings,
+       ROUND(AVG(rating), 3)  AS avg_rating,
+       COUNT(DISTINCT userId) AS active_users
+FROM ratings
+GROUP BY rating_year
+ORDER BY rating_year
+
+ rating_year  num_ratings  avg_rating  active_users
+        1995            3       3.667             1
+        1996      1430093       3.546         23028
+        1997       626202       3.588         10014
+        1998       272099       3.513          3315
+        1999      1059080       3.617          8387
+        2000      1735398       3.575         13303
+        2001      1058750       3.532          9300
+        2002       776654       3.486          7098
+        2003       920295       3.477          7674
+        2004      1048116       3.431          7842
+        2005      1613550       3.434         11187
+        2006      1038458       3.467          9167
+        2007       931432       3.472          8472
+        2008      1018001       3.538          9662
+        2009       810127       3.506          8793
+        2010       792436       3.528          8857
+        2011       676498       3.555          8402
+        2012       635208       3.615          7834
+        2013       515684       3.653          7196
+        2014       478270       3.611          6469
+        2015      1604971       3.557         14262
+        2016      1757440       3.531         14270
+        2017      1689935       3.546         13252
+        2018      1310761       3.564         12001
+        2019      1200634       3.576         10601
+  table -> /mnt/e/BDA proje/results/4_2_yearly_volume.csv
+  chart -> /mnt/e/BDA proje/charts/02_yearly_volume_and_avg.png
+
+======================================================================
+STAGE 4.3  Long-tail movie popularity
+======================================================================
+                               metric    value
+                    movies_in_catalog 62423.00
+                  movies_with_ratings 59047.00
+                   movies_never_rated  3376.00
+ top_1pct_movies_share_of_ratings_pct    47.59
+top_10pct_movies_share_of_ratings_pct    94.02
+             median_ratings_per_movie     6.00
+            movies_with_lt_10_ratings 34717.00
+         movies_with_exactly_1_rating 10298.00
+             max_ratings_single_movie 81491.00
+  table -> /mnt/e/BDA proje/results/4_3_long_tail.csv
+  chart -> /mnt/e/BDA proje/charts/03_long_tail.png
+
+======================================================================
+STAGE 4.4  User activity
+======================================================================
+Ratings per user:
+count    162541.0
+mean        153.8
+std         268.0
+min          20.0
+25%          36.0
+50%          71.0
+75%         162.0
+90%         353.0
+99%        1228.0
+max       32202.0
+  table -> /mnt/e/BDA proje/results/4_4_user_activity.csv
+  chart -> /mnt/e/BDA proje/charts/04_user_activity.png
+
+======================================================================
+STAGE 5 - Q1  Ratings volume and average rating per genre
+======================================================================
+SELECT g.genre,
+       COUNT(*)                  AS num_ratings,
+       ROUND(AVG(r.rating), 3)   AS avg_rating,
+       COUNT(DISTINCT r.movieId) AS rated_movies
+FROM ratings r
+JOIN movie_genres g ON r.movieId = g.movieId
+GROUP BY g.genre
+ORDER BY num_ratings DESC
+
+      genre  num_ratings  avg_rating  rated_movies
+      Drama     10962833       3.677         24465
+     Comedy      8926230       3.424         16051
+     Action      7446918       3.467          6913
+   Thriller      6763272       3.523          8330
+  Adventure      5832424       3.517          3868
+    Romance      4497291       3.543          7305
+     Sci-Fi      4325740       3.478          3502
+      Crime      4190259       3.685          5024
+    Fantasy      2831585       3.512          2667
+   Children      2124258       3.433          2866
+    Mystery      2010995       3.670          2782
+     Horror      1892183       3.294          5746
+  Animation      1630987       3.615          2911
+        War      1267346       3.791          1770
+       IMAX      1063279       3.604           195
+    Musical       964252       3.555          1017
+    Western       483731       3.586          1156
+Documentary       322449       3.705          5453
+  Film-Noir       247227       3.926           349
+  table -> /mnt/e/BDA proje/results/5_q1_genre_stats.csv
+  chart -> /mnt/e/BDA proje/charts/05_genre_volume.png
+  chart -> /mnt/e/BDA proje/charts/06_genre_avg_rating.png
+
+======================================================================
+STAGE 5 - Q2  Top 20 most-rated movies
+======================================================================
+SELECT m.clean_title AS title, m.year,
+       COUNT(*)                AS num_ratings,
+       ROUND(AVG(r.rating), 2) AS avg_rating
+FROM ratings r
+JOIN movies m ON r.movieId = m.movieId
+GROUP BY m.movieId, m.clean_title, m.year
+ORDER BY num_ratings DESC
+LIMIT 20
+
+                                                                  title  year  num_ratings  avg_rating
+                                                           Forrest Gump  1994        81491        4.05
+                                              Shawshank Redemption, The  1994        81482        4.41
+                                                           Pulp Fiction  1994        79672        4.19
+                                              Silence of the Lambs, The  1991        74127        4.15
+                                                            Matrix, The  1999        72674        4.15
+                                     Star Wars: Episode IV - A New Hope  1977        68717        4.12
+                                                          Jurassic Park  1993        64144        3.68
+                                                       Schindler's List  1993        60411        4.25
+                                                             Braveheart  1995        59184        4.00
+                                                             Fight Club  1999        58773        4.23
+                                             Terminator 2: Judgment Day  1991        57379        3.95
+                         Star Wars: Episode V - The Empire Strikes Back  1980        57361        4.14
+                                                              Toy Story  1995        57309        3.89
+                     Lord of the Rings: The Fellowship of the Ring, The  2001        55736        4.09
+                                                    Usual Suspects, The  1995        55366        4.28
+                             Star Wars: Episode VI - Return of the Jedi  1983        54917        4.00
+Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark)  1981        54675        4.12
+                                                        American Beauty  1999        53689        4.11
+                                                         Godfather, The  1972        52498        4.32
+                                 Lord of the Rings: The Two Towers, The  2002        51138        4.07
+  table -> /mnt/e/BDA proje/results/5_q2_most_rated.csv
+
+======================================================================
+STAGE 5 - Q3  Top 20 highest-rated movies (>= 1000 ratings)
+======================================================================
+SELECT m.clean_title AS title, m.year,
+       COUNT(*)                AS num_ratings,
+       ROUND(AVG(r.rating), 3) AS avg_rating
+FROM ratings r
+JOIN movies m ON r.movieId = m.movieId
+GROUP BY m.movieId, m.clean_title, m.year
+HAVING COUNT(*) >= 1000
+ORDER BY avg_rating DESC, num_ratings DESC
+LIMIT 20
+
+                                                               title  year  num_ratings  avg_rating
+                                                     Planet Earth II  2016         1124       4.483
+                                                        Planet Earth  2006         1747       4.465
+                                           Shawshank Redemption, The  1994        81482       4.414
+                                                    Band of Brothers  2001         1356       4.399
+                                                      Godfather, The  1972        52498       4.324
+                                                 Usual Suspects, The  1995        55366       4.284
+                                             Godfather: Part II, The  1974        34188       4.262
+                                Seven Samurai (Shichinin no samurai)  1954        13367       4.255
+                                                    Schindler's List  1993        60411       4.248
+                                                        12 Angry Men  1957        16569       4.243
+                                                         Rear Window  1954        20162       4.238
+                                                          Fight Club  1999        58773       4.228
+                                     One Flew Over the Cuckoo's Nest  1975        36058       4.219
+Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb  1964        26714       4.216
+                       Spirited Away (Sen to Chihiro no kamikakushi)  2001        22719       4.212
+                                                            Whiplash  2013         1030       4.210
+                                                          Casablanca  1942        26890       4.207
+                              Sunset Blvd. (a.k.a. Sunset Boulevard)  1950         7368       4.207
+                                                      Third Man, The  1949         7194       4.201
+                        Lives of Others, The (Das leben der Anderen)  2006         9177       4.200
+  table -> /mnt/e/BDA proje/results/5_q3_top_rated.csv
+
+======================================================================
+STAGE 5 - Q4  Genre share of ratings per year
+======================================================================
+WITH gy AS (
+  SELECT r.rating_year, g.genre
+  FROM ratings r
+  JOIN movie_genres g ON r.movieId = g.movieId
+  WHERE r.rating_year >= 1996
+),
+totals AS (
+  SELECT rating_year, COUNT(*) AS total FROM gy GROUP BY rating_year
+)
+SELECT gy.rating_year, gy.genre,
+       ROUND(100.0 * COUNT(*) / MAX(t.total), 2) AS share_pct
+FROM gy
+JOIN totals t ON gy.rating_year = t.rating_year
+GROUP BY gy.rating_year, gy.genre
+ORDER BY gy.rating_year, share_pct DESC
+
+ rating_year     genre share_pct
+        1996     Drama     16.02
+        1996    Comedy     13.89
+        1996  Thriller     12.09
+        1996    Action     11.33
+        1996 Adventure      8.24
+        1996   Romance      8.21
+        1996     Crime      6.68
+        1996    Sci-Fi      4.37
+        1996  Children      3.92
+        1996   Fantasy      3.16
+... (456 rows total)
+  table -> /mnt/e/BDA proje/results/5_q4_genre_share_by_year.csv
+
+Top-6 genres, % share by year:
+genre        Drama Comedy Action Thriller Adventure Romance
+rating_year                                                
+1996         16.02  13.89  11.33    12.09      8.24    8.21
+1997         16.60  14.28  10.92    11.58      8.81    8.45
+1998         17.39  13.69  10.19    10.47      7.58    8.62
+1999         18.41  15.21   9.32     8.94      7.35    8.53
+2000         17.76  15.13   9.83     9.41      7.71    7.72
+2001         17.42  15.61  10.14     9.70      7.58    7.74
+2002         17.07  15.61   9.76     9.66      7.65    7.70
+2003         17.09  15.66   9.85     9.42      7.79    7.58
+2004         16.26  15.23  10.57     9.55      8.39    7.39
+2005         16.06  14.87  10.73     9.56      8.53    7.19
+2006         16.22  14.09  10.80     9.93      8.54    7.06
+2007         16.29  13.33  10.95    10.43      8.70    6.65
+2008         16.08  12.88  11.21    10.33      8.78    6.48
+2009         16.24  13.02  10.64    10.03      8.39    6.68
+2010         16.04  12.61  10.75    10.08      8.41    6.45
+2011         16.30  12.46  10.61    10.20      8.26    6.33
+2012         16.70  12.17  10.69     9.99      8.36    6.22
+2013         16.89  11.57  10.85     9.90      8.40    5.97
+2014         16.87  11.41  11.02     9.47      8.72    5.82
+2015         15.77  10.95  11.83    10.13      9.09    5.50
+2016         14.81  11.36  12.06     9.77      9.67    5.38
+2017         14.78  11.35  11.98     9.82      9.45    5.34
+2018         14.88  11.30  12.01     9.78      9.58    5.17
+2019         15.00  11.06  12.00     9.89      9.46    4.86
+  chart -> /mnt/e/BDA proje/charts/07_genre_share_trend.png
+
+======================================================================
+STAGE 5 - Q5  Average rating by movie release decade
+======================================================================
+SELECT CAST(FLOOR(m.year / 10) * 10 AS INT) AS decade,
+       COUNT(DISTINCT m.movieId)            AS movies,
+       COUNT(*)                             AS num_ratings,
+       ROUND(AVG(r.rating), 3)              AS avg_rating
+FROM ratings r
+JOIN movies m ON r.movieId = m.movieId
+WHERE m.year IS NOT NULL
+GROUP BY CAST(FLOOR(m.year / 10) * 10 AS INT)
+HAVING COUNT(*) >= 1000
+ORDER BY decade
+
+ decade  movies  num_ratings  avg_rating
+   1900     145         1583       3.353
+   1910     233         2894       3.176
+   1920     535        38307       3.791
+   1930    1674       193293       3.806
+   1940    1958       303977       3.872
+   1950    2568       496552       3.851
+   1960    3267       733063       3.797
+   1970    4410      1269123       3.773
+   1980    4873      3186022       3.567
+   1990    6375      9177164       3.468
+   2000   12435      6885160       3.485
+   2010   20083      2700197       3.539
+  table -> /mnt/e/BDA proje/results/5_q5_decade_avg_rating.csv
+  chart -> /mnt/e/BDA proje/charts/08_decade_avg_rating.png
+
+======================================================================
+PHASE 4 COMPLETE
+======================================================================
+Charts  : /mnt/e/BDA proje/charts
+Results : /mnt/e/BDA proje/results

@@ -1,0 +1,253 @@
+26/11/26 20:09:01 WARN Utils: Your hostname, wasaypc resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/11/26 20:09:01 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/11/26 20:09:03 INFO SparkContext: Running Spark version 3.5.8
+26/11/26 20:09:03 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/11/26 20:09:03 INFO SparkContext: Java version 11.0.32
+26/11/26 20:09:03 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/26 20:09:03 INFO ResourceUtils: ==============================================================
+26/11/26 20:09:03 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/26 20:09:03 INFO ResourceUtils: ==============================================================
+26/11/26 20:09:03 INFO SparkContext: Submitted application: BDA-Phase3-Cleaning
+26/11/26 20:09:03 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/26 20:09:03 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/11/26 20:09:03 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/26 20:09:03 INFO SecurityManager: Changing view acls to: hadoop
+26/11/26 20:09:03 INFO SecurityManager: Changing modify acls to: hadoop
+26/11/26 20:09:03 INFO SecurityManager: Changing view acls groups to: 
+26/11/26 20:09:03 INFO SecurityManager: Changing modify acls groups to: 
+26/11/26 20:09:03 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/11/26 20:09:04 INFO Utils: Successfully started service 'sparkDriver' on port 41367.
+26/11/26 20:09:04 INFO SparkEnv: Registering MapOutputTracker
+26/11/26 20:09:04 INFO SparkEnv: Registering BlockManagerMaster
+26/11/26 20:09:04 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/26 20:09:04 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/26 20:09:04 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/26 20:09:04 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-b28297df-7b98-4a9f-92be-3f67b1433521
+26/11/26 20:09:04 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/11/26 20:09:04 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/26 20:09:05 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/26 20:09:05 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/26 20:09:05 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+26/11/26 20:09:06 INFO Configuration: resource-types.xml not found
+26/11/26 20:09:06 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/11/26 20:09:06 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (3072 MB per container)
+26/11/26 20:09:06 INFO Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
+26/11/26 20:09:06 INFO Client: Setting up container launch context for our AM
+26/11/26 20:09:06 INFO Client: Setting up the launch environment for our AM container
+26/11/26 20:09:06 INFO Client: Preparing resources for our AM container
+26/11/26 20:09:06 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/11/26 20:09:09 INFO Client: Uploading resource file:/tmp/spark-ddf40564-6bb9-45fe-b1a4-6dc3bf48d8e9/__spark_libs__15217123461597301325.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1795704494494_0001/__spark_libs__15217123461597301325.zip
+26/11/26 20:09:11 INFO Client: Uploading resource file:/home/hadoop/spark/python/lib/pyspark.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1795704494494_0001/pyspark.zip
+26/11/26 20:09:11 INFO Client: Uploading resource file:/home/hadoop/spark/python/lib/py4j-0.10.9.7-src.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1795704494494_0001/py4j-0.10.9.7-src.zip
+26/11/26 20:09:12 INFO Client: Uploading resource file:/tmp/spark-ddf40564-6bb9-45fe-b1a4-6dc3bf48d8e9/__spark_conf__7735129162511340764.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1795704494494_0001/__spark_conf__.zip
+26/11/26 20:09:13 INFO SecurityManager: Changing view acls to: hadoop
+26/11/26 20:09:13 INFO SecurityManager: Changing modify acls to: hadoop
+26/11/26 20:09:13 INFO SecurityManager: Changing view acls groups to: 
+26/11/26 20:09:13 INFO SecurityManager: Changing modify acls groups to: 
+26/11/26 20:09:13 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/11/26 20:09:13 INFO Client: Submitting application application_1795704494494_0001 to ResourceManager
+26/11/26 20:09:13 INFO YarnClientImpl: Submitted application application_1795704494494_0001
+26/11/26 20:09:14 INFO Client: Application report for application_1795704494494_0001 (state: ACCEPTED)
+26/11/26 20:09:14 INFO Client: 
+	 client token: N/A
+	 diagnostics: [Thu Nov 26 20:09:14 +0500 2026] Scheduler has assigned a container for AM, waiting for AM container to be launched
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1795705753397
+	 final status: UNDEFINED
+	 tracking URL: http://wasaypc.localdomain:8088/proxy/application_1795704494494_0001/
+	 user: hadoop
+26/11/26 20:09:25 INFO Client: Application report for application_1795704494494_0001 (state: RUNNING)
+26/11/26 20:09:25 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 10.255.255.254
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1795705753397
+	 final status: UNDEFINED
+	 tracking URL: http://wasaypc.localdomain:8088/proxy/application_1795704494494_0001/
+	 user: hadoop
+26/11/26 20:09:25 INFO YarnClientSchedulerBackend: Application application_1795704494494_0001 has started running.
+26/11/26 20:09:25 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 32887.
+26/11/26 20:09:25 INFO NettyBlockTransferService: Server created on 10.255.255.254:32887
+26/11/26 20:09:25 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/26 20:09:26 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 32887, None)
+26/11/26 20:09:26 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:32887 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 32887, None)
+26/11/26 20:09:26 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 32887, None)
+26/11/26 20:09:26 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 32887, None)
+26/11/26 20:09:26 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> wasaypc.localdomain, PROXY_URI_BASES -> http://wasaypc.localdomain:8088/proxy/application_1795704494494_0001), /proxy/application_1795704494494_0001
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /jobs: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /jobs/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /jobs/job: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /jobs/job/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /stages: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /stages/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /stages/stage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /stages/stage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /stages/pool: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /stages/pool/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /storage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /storage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /storage/rdd: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /storage/rdd/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /environment: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /environment/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /executors: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /executors/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /executors/threadDump: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /executors/threadDump/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /executors/heapHistogram: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /executors/heapHistogram/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:26 INFO ServerInfo: Adding filter to /static: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:27 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:27 INFO ServerInfo: Adding filter to /api: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:27 INFO ServerInfo: Adding filter to /jobs/job/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:27 INFO ServerInfo: Adding filter to /stages/stage/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:27 INFO ServerInfo: Adding filter to /metrics/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:09:27 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark-client://YarnAM)
+26/11/26 20:09:35 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:58480) with ID 1,  ResourceProfileId 0
+26/11/26 20:09:35 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after waiting maxRegisteredResourcesWaitingTime: 30000000000(ns)
+26/11/26 20:09:35 INFO BlockManagerMasterEndpoint: Registering block manager wasaypc.localdomain:41719 with 1048.8 MiB RAM, BlockManagerId(1, wasaypc.localdomain, 41719, None)
+
+======================================================================
+1. Read raw CSVs from HDFS with explicit StructType schemas
+======================================================================
+root
+ |-- userId: integer (nullable = true)
+ |-- movieId: integer (nullable = true)
+ |-- rating: double (nullable = true)
+ |-- timestamp: long (nullable = true)
+
+root
+ |-- movieId: integer (nullable = true)
+ |-- title: string (nullable = true)
+ |-- genres: string (nullable = true)
+
+Raw ratings rows : 25,000,095
+Raw movies rows  : 62,423
+
+======================================================================
+2. Data quality checks - ratings
+======================================================================
+Null count per column:
++------+-------+------+---------+
+|userId|movieId|rating|timestamp|
++------+-------+------+---------+
+|     0|      0|     0|        0|
++------+-------+------+---------+
+
+Ratings outside 0.5-5.0 / not in 0.5 steps : 0
+Duplicate (userId, movieId) pairs          : 0
+
+======================================================================
+2b. Data quality checks - movies
+======================================================================
+Null count per column:
++-------+-----+------+
+|movieId|title|genres|
++-------+-----+------+
+|      0|    0|     0|
++-------+-----+------+
+
+Movies with '(no genres listed)' : 5,062
+
+======================================================================
+3. Clean and transform
+======================================================================
+Ratings referencing unknown movieId : 0
+
+======================================================================
+4. Write Parquet to HDFS
+======================================================================
+Wrote hdfs:///bda_project/movielens/clean/ratings  (partitioned by rating_year)
+Wrote hdfs:///bda_project/movielens/clean/movies
+
+======================================================================
+5. Verify by reading Parquet back
+======================================================================
+root
+ |-- userId: integer (nullable = true)
+ |-- movieId: integer (nullable = true)
+ |-- rating: double (nullable = true)
+ |-- timestamp: long (nullable = true)
+ |-- rating_ts: timestamp (nullable = true)
+ |-- rating_year: integer (nullable = true)
+
+root
+ |-- movieId: integer (nullable = true)
+ |-- title: string (nullable = true)
+ |-- clean_title: string (nullable = true)
+ |-- year: integer (nullable = true)
+ |-- genres: string (nullable = true)
+ |-- genres_array: array (nullable = true)
+ |    |-- element: string (containsNull = true)
+ |-- num_genres: integer (nullable = true)
+
+Sample ratings:
++------+-------+------+----------+-------------------+-----------+
+|userId|movieId|rating|timestamp |rating_ts          |rating_year|
++------+-------+------+----------+-------------------+-----------+
+|1     |296    |5.0   |1147880044|2006-05-17 15:34:04|2006       |
+|1     |306    |3.5   |1147868817|2006-05-17 12:26:57|2006       |
+|1     |307    |5.0   |1147868828|2006-05-17 12:27:08|2006       |
+|1     |665    |5.0   |1147878820|2006-05-17 15:13:40|2006       |
+|1     |899    |3.5   |1147868510|2006-05-17 12:21:50|2006       |
++------+-------+------+----------+-------------------+-----------+
+only showing top 5 rows
+
+Sample movies:
++-------+------------------------------+-----------------------+----+--------------------------+------------------------------+----------+
+|movieId|title                         |clean_title            |year|genres                    |genres_array                  |num_genres|
++-------+------------------------------+-----------------------+----+--------------------------+------------------------------+----------+
+|2      |Jumanji (1995)                |Jumanji                |1995|Adventure|Children|Fantasy|[Adventure, Children, Fantasy]|3         |
+|3      |Grumpier Old Men (1995)       |Grumpier Old Men       |1995|Comedy|Romance            |[Comedy, Romance]             |2         |
+|8      |Tom and Huck (1995)           |Tom and Huck           |1995|Adventure|Children        |[Adventure, Children]         |2         |
+|9      |Sudden Death (1995)           |Sudden Death           |1995|Action                    |[Action]                      |1         |
+|11     |American President, The (1995)|American President, The|1995|Comedy|Drama|Romance      |[Comedy, Drama, Romance]      |3         |
++-------+------------------------------+-----------------------+----+--------------------------+------------------------------+----------+
+only showing top 5 rows
+
+Ratings per year (partition check):
++-----------+-------+
+|rating_year|  count|
++-----------+-------+
+|       1995|      3|
+|       1996|1430093|
+|       1997| 626202|
+|       1998| 272099|
+|       1999|1059080|
+|       2000|1735398|
+|       2001|1058750|
+|       2002| 776654|
+|       2003| 920295|
+|       2004|1048116|
+|       2005|1613550|
+|       2006|1038458|
+|       2007| 931432|
+|       2008|1018001|
+|       2009| 810127|
+|       2010| 792436|
+|       2011| 676498|
+|       2012| 635208|
+|       2013| 515684|
+|       2014| 478270|
+|       2015|1604971|
+|       2016|1757440|
+|       2017|1689935|
+|       2018|1310761|
+|       2019|1200634|
++-----------+-------+
+
+
+======================================================================
+SUMMARY
+======================================================================
+                                       raw         clean     removed
+ratings                         25,000,095    25,000,095           0
+movies                              62,423        62,423           0
+  invalid rating values : 0
+  duplicate pairs       : 0
+  orphan movieIds       : 0
+  movies w/o genres     : 5,062 (kept, empty genres_array)

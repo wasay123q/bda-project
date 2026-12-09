@@ -1,0 +1,205 @@
+26/11/26 20:31:38 WARN Utils: Your hostname, wasaypc resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/11/26 20:31:38 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/11/26 20:31:40 INFO SparkContext: Running Spark version 3.5.8
+26/11/26 20:31:40 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/11/26 20:31:40 INFO SparkContext: Java version 11.0.32
+26/11/26 20:31:40 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/26 20:31:41 INFO ResourceUtils: ==============================================================
+26/11/26 20:31:41 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/26 20:31:41 INFO ResourceUtils: ==============================================================
+26/11/26 20:31:41 INFO SparkContext: Submitted application: BDA-Stage3-RDD
+26/11/26 20:31:41 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memoryOverhead -> name: memoryOverhead, amount: 768, script: , vendor: , cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 1536, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/26 20:31:41 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/11/26 20:31:41 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/26 20:31:41 INFO SecurityManager: Changing view acls to: hadoop
+26/11/26 20:31:41 INFO SecurityManager: Changing modify acls to: hadoop
+26/11/26 20:31:41 INFO SecurityManager: Changing view acls groups to: 
+26/11/26 20:31:41 INFO SecurityManager: Changing modify acls groups to: 
+26/11/26 20:31:41 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/11/26 20:31:41 INFO Utils: Successfully started service 'sparkDriver' on port 45033.
+26/11/26 20:31:41 INFO SparkEnv: Registering MapOutputTracker
+26/11/26 20:31:41 INFO SparkEnv: Registering BlockManagerMaster
+26/11/26 20:31:41 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/26 20:31:41 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/26 20:31:41 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/26 20:31:41 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-e6ec5613-3173-4ae5-aab9-9f5d83771922
+26/11/26 20:31:42 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/11/26 20:31:42 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/26 20:31:42 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/26 20:31:42 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/26 20:31:42 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+26/11/26 20:31:43 INFO Configuration: resource-types.xml not found
+26/11/26 20:31:43 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/11/26 20:31:43 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (3072 MB per container)
+26/11/26 20:31:43 INFO Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
+26/11/26 20:31:43 INFO Client: Setting up container launch context for our AM
+26/11/26 20:31:43 INFO Client: Setting up the launch environment for our AM container
+26/11/26 20:31:43 INFO Client: Preparing resources for our AM container
+26/11/26 20:31:43 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/11/26 20:31:46 INFO Client: Uploading resource file:/tmp/spark-8709c035-3007-4f82-949e-6c9dd5eba13a/__spark_libs__2051096130847626889.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1795704494494_0003/__spark_libs__2051096130847626889.zip
+26/11/26 20:31:48 INFO Client: Uploading resource file:/home/hadoop/spark/python/lib/pyspark.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1795704494494_0003/pyspark.zip
+26/11/26 20:31:48 INFO Client: Uploading resource file:/home/hadoop/spark/python/lib/py4j-0.10.9.7-src.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1795704494494_0003/py4j-0.10.9.7-src.zip
+26/11/26 20:31:49 INFO Client: Uploading resource file:/tmp/spark-8709c035-3007-4f82-949e-6c9dd5eba13a/__spark_conf__14527148435557016175.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1795704494494_0003/__spark_conf__.zip
+26/11/26 20:31:49 INFO SecurityManager: Changing view acls to: hadoop
+26/11/26 20:31:49 INFO SecurityManager: Changing modify acls to: hadoop
+26/11/26 20:31:49 INFO SecurityManager: Changing view acls groups to: 
+26/11/26 20:31:49 INFO SecurityManager: Changing modify acls groups to: 
+26/11/26 20:31:49 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/11/26 20:31:49 INFO Client: Submitting application application_1795704494494_0003 to ResourceManager
+26/11/26 20:31:49 INFO YarnClientImpl: Submitted application application_1795704494494_0003
+26/11/26 20:31:50 INFO Client: Application report for application_1795704494494_0003 (state: ACCEPTED)
+26/11/26 20:31:50 INFO Client: 
+	 client token: N/A
+	 diagnostics: AM container is launched, waiting for AM container to Register with RM
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1795707109286
+	 final status: UNDEFINED
+	 tracking URL: http://wasaypc.localdomain:8088/proxy/application_1795704494494_0003/
+	 user: hadoop
+26/11/26 20:31:57 INFO Client: Application report for application_1795704494494_0003 (state: RUNNING)
+26/11/26 20:31:57 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 10.255.255.254
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1795707109286
+	 final status: UNDEFINED
+	 tracking URL: http://wasaypc.localdomain:8088/proxy/application_1795704494494_0003/
+	 user: hadoop
+26/11/26 20:31:57 INFO YarnClientSchedulerBackend: Application application_1795704494494_0003 has started running.
+26/11/26 20:31:57 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 43869.
+26/11/26 20:31:57 INFO NettyBlockTransferService: Server created on 10.255.255.254:43869
+26/11/26 20:31:57 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/26 20:31:57 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 43869, None)
+26/11/26 20:31:57 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:43869 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 43869, None)
+26/11/26 20:31:57 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 43869, None)
+26/11/26 20:31:57 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 43869, None)
+26/11/26 20:31:57 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> wasaypc.localdomain, PROXY_URI_BASES -> http://wasaypc.localdomain:8088/proxy/application_1795704494494_0003), /proxy/application_1795704494494_0003
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /jobs: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /jobs/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /jobs/job: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /jobs/job/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /stages: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /stages/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /stages/stage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /stages/stage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /stages/pool: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /stages/pool/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /storage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /storage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /storage/rdd: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /storage/rdd/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /environment: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /environment/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /executors: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /executors/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /executors/threadDump: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /executors/threadDump/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /executors/heapHistogram: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /executors/heapHistogram/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /static: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /api: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /jobs/job/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /stages/stage/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO ServerInfo: Adding filter to /metrics/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/11/26 20:31:58 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark-client://YarnAM)
+26/11/26 20:32:06 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:48756) with ID 1,  ResourceProfileId 0
+26/11/26 20:32:07 INFO BlockManagerMasterEndpoint: Registering block manager wasaypc.localdomain:35975 with 741.6 MiB RAM, BlockManagerId(1, wasaypc.localdomain, 35975, None)
+26/11/26 20:32:08 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:48778) with ID 2,  ResourceProfileId 0
+26/11/26 20:32:08 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.8
+26/11/26 20:32:09 INFO BlockManagerMasterEndpoint: Registering block manager wasaypc.localdomain:44239 with 741.6 MiB RAM, BlockManagerId(2, wasaypc.localdomain, 44239, None)
+
+======================================================================
+1. Load raw ratings.csv as an RDD and validate every line
+======================================================================
+Header     : userId,movieId,rating,timestamp
+Partitions : 12
+Data lines   : 25,000,095
+Valid rows   : 25,000,095
+Invalid rows : 0
+First 3 parsed records: [(1, 296, 5.0, 1147880044), (1, 306, 3.5, 1147868817), (1, 307, 5.0, 1147868828)]
+
+======================================================================
+2. Rating distribution: map -> reduceByKey -> sortByKey -> collect
+======================================================================
+   0.5     393,068   1.57%
+   1.0     776,815   3.11%
+   1.5     399,490   1.60%
+   2.0   1,640,868   6.56%
+   2.5   1,262,797   5.05%
+   3.0   4,896,928  19.59%
+   3.5   3,177,318  12.71%
+   4.0   6,639,798  26.56%
+   4.5   2,200,539   8.80%
+   5.0   3,612,474  14.45%
+
+======================================================================
+3. Ratings per user: map -> reduceByKey -> stats / takeOrdered
+======================================================================
+Users            : 162,541
+Mean per user    : 153.8
+Min / Max        : 20 / 32,202
+Top 5 most active users (userId, ratings):
+    72315   32,202
+    80974    9,178
+   137293    8,913
+    33844    7,919
+    20055    7,488
+
+======================================================================
+4. Movies per genre: flatMap -> map -> reduceByKey -> sortBy
+======================================================================
+  Drama        25,606 movies
+  Comedy       16,870 movies
+  Thriller      8,654 movies
+  Romance       7,719 movies
+  Action        7,348 movies
+  Horror        5,989 movies
+  Documentary   5,605 movies
+  Crime         5,319 movies
+  Adventure     4,145 movies
+  Sci-Fi        3,595 movies
+  Children      2,935 movies
+  Animation     2,929 movies
+  Mystery       2,925 movies
+  Fantasy       2,731 movies
+  War           1,874 movies
+  Western       1,399 movies
+  Musical       1,054 movies
+  Film-Noir       353 movies
+  IMAX            195 movies
+Saved -> hdfs:///bda_project/movielens/clean/rdd/genre_movie_counts
+
+======================================================================
+5. Average rating per genre: reduceByKey -> join -> reduceByKey
+======================================================================
+  genre           avg      ratings
+  Drama         3.677   10,962,833
+  Comedy        3.424    8,926,230
+  Action        3.467    7,446,918
+  Thriller      3.523    6,763,272
+  Adventure     3.517    5,832,424
+  Romance       3.543    4,497,291
+  Sci-Fi        3.478    4,325,740
+  Crime         3.685    4,190,259
+  Fantasy       3.512    2,831,585
+  Children      3.433    2,124,258
+  Mystery        3.67    2,010,995
+  Horror        3.294    1,892,183
+  Animation     3.615    1,630,987
+  War           3.791    1,267,346
+  IMAX          3.604    1,063,279
+  Musical       3.555      964,252
+  Western       3.586      483,731
+  Documentary   3.705      322,449
+  Film-Noir     3.926      247,227
+
+Cross-check: these values should match Spark SQL Q1 from Phase 4 (e.g. Drama 3.677 / 10,962,833).
+
+======================================================================
+PHASE 5 (RDD) COMPLETE
+======================================================================

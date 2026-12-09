@@ -1,0 +1,402 @@
+26/12/05 12:25:03 WARN Utils: Your hostname, wasaypc resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/05 12:25:03 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/12/05 12:25:06 INFO SparkContext: Running Spark version 3.5.8
+26/12/05 12:25:06 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/05 12:25:06 INFO SparkContext: Java version 11.0.32
+26/12/05 12:25:06 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/05 12:25:07 INFO ResourceUtils: ==============================================================
+26/12/05 12:25:07 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/05 12:25:07 INFO ResourceUtils: ==============================================================
+26/12/05 12:25:07 INFO SparkContext: Submitted application: BDA-Phase9-ALS
+26/12/05 12:25:07 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/05 12:25:07 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/05 12:25:07 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/05 12:25:07 INFO SecurityManager: Changing view acls to: hadoop
+26/12/05 12:25:07 INFO SecurityManager: Changing modify acls to: hadoop
+26/12/05 12:25:07 INFO SecurityManager: Changing view acls groups to: 
+26/12/05 12:25:07 INFO SecurityManager: Changing modify acls groups to: 
+26/12/05 12:25:07 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/12/05 12:25:07 INFO Utils: Successfully started service 'sparkDriver' on port 40651.
+26/12/05 12:25:07 INFO SparkEnv: Registering MapOutputTracker
+26/12/05 12:25:07 INFO SparkEnv: Registering BlockManagerMaster
+26/12/05 12:25:07 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/05 12:25:07 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/05 12:25:07 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/05 12:25:08 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-b3072753-8610-407f-88e3-671bcf7b6158
+26/12/05 12:25:08 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/12/05 12:25:08 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/05 12:25:08 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/05 12:25:08 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/05 12:25:08 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/05 12:25:09 INFO Configuration: resource-types.xml not found
+26/12/05 12:25:09 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/05 12:25:09 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (3072 MB per container)
+26/12/05 12:25:09 INFO Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
+26/12/05 12:25:09 INFO Client: Setting up container launch context for our AM
+26/12/05 12:25:09 INFO Client: Setting up the launch environment for our AM container
+26/12/05 12:25:09 INFO Client: Preparing resources for our AM container
+26/12/05 12:25:09 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/12/05 12:25:12 INFO Client: Uploading resource file:/tmp/spark-de0e73eb-cf03-4032-9fad-806875333b3a/__spark_libs__12111200475033001482.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796448981988_0002/__spark_libs__12111200475033001482.zip
+26/12/05 12:25:14 INFO Client: Uploading resource file:/home/hadoop/spark/python/lib/pyspark.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796448981988_0002/pyspark.zip
+26/12/05 12:25:14 INFO Client: Uploading resource file:/home/hadoop/spark/python/lib/py4j-0.10.9.7-src.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796448981988_0002/py4j-0.10.9.7-src.zip
+26/12/05 12:25:14 INFO Client: Uploading resource file:/tmp/spark-de0e73eb-cf03-4032-9fad-806875333b3a/__spark_conf__4124697590487708775.zip -> hdfs://localhost:9000/user/hadoop/.sparkStaging/application_1796448981988_0002/__spark_conf__.zip
+26/12/05 12:25:15 INFO SecurityManager: Changing view acls to: hadoop
+26/12/05 12:25:15 INFO SecurityManager: Changing modify acls to: hadoop
+26/12/05 12:25:15 INFO SecurityManager: Changing view acls groups to: 
+26/12/05 12:25:15 INFO SecurityManager: Changing modify acls groups to: 
+26/12/05 12:25:15 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/12/05 12:25:15 INFO Client: Submitting application application_1796448981988_0002 to ResourceManager
+26/12/05 12:25:15 INFO YarnClientImpl: Submitted application application_1796448981988_0002
+26/12/05 12:25:16 INFO Client: Application report for application_1796448981988_0002 (state: ACCEPTED)
+26/12/05 12:25:16 INFO Client: 
+	 client token: N/A
+	 diagnostics: AM container is launched, waiting for AM container to Register with RM
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796455515497
+	 final status: UNDEFINED
+	 tracking URL: http://wasaypc.localdomain:8088/proxy/application_1796448981988_0002/
+	 user: hadoop
+26/12/05 12:25:22 INFO Client: Application report for application_1796448981988_0002 (state: RUNNING)
+26/12/05 12:25:22 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 10.255.255.254
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796455515497
+	 final status: UNDEFINED
+	 tracking URL: http://wasaypc.localdomain:8088/proxy/application_1796448981988_0002/
+	 user: hadoop
+26/12/05 12:25:22 INFO YarnClientSchedulerBackend: Application application_1796448981988_0002 has started running.
+26/12/05 12:25:22 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 39787.
+26/12/05 12:25:22 INFO NettyBlockTransferService: Server created on 10.255.255.254:39787
+26/12/05 12:25:22 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/05 12:25:22 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 39787, None)
+26/12/05 12:25:22 INFO BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:39787 with 1048.8 MiB RAM, BlockManagerId(driver, 10.255.255.254, 39787, None)
+26/12/05 12:25:22 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 39787, None)
+26/12/05 12:25:22 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 39787, None)
+26/12/05 12:25:22 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> wasaypc.localdomain, PROXY_URI_BASES -> http://wasaypc.localdomain:8088/proxy/application_1796448981988_0002), /proxy/application_1796448981988_0002
+26/12/05 12:25:22 INFO ServerInfo: Adding filter to /jobs: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:22 INFO ServerInfo: Adding filter to /jobs/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:22 INFO ServerInfo: Adding filter to /jobs/job: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:22 INFO ServerInfo: Adding filter to /jobs/job/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:22 INFO ServerInfo: Adding filter to /stages: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:22 INFO ServerInfo: Adding filter to /stages/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:22 INFO ServerInfo: Adding filter to /stages/stage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:22 INFO ServerInfo: Adding filter to /stages/stage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:22 INFO ServerInfo: Adding filter to /stages/pool: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:22 INFO ServerInfo: Adding filter to /stages/pool/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:22 INFO ServerInfo: Adding filter to /storage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:22 INFO ServerInfo: Adding filter to /storage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /storage/rdd: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /storage/rdd/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /environment: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /environment/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /executors: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /executors/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /executors/threadDump: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /executors/threadDump/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /executors/heapHistogram: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /executors/heapHistogram/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /static: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /api: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /jobs/job/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /stages/stage/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO ServerInfo: Adding filter to /metrics/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/05 12:25:23 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark-client://YarnAM)
+26/12/05 12:25:29 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:48536) with ID 1,  ResourceProfileId 0
+26/12/05 12:25:29 INFO BlockManagerMasterEndpoint: Registering block manager wasaypc.localdomain:37173 with 1048.8 MiB RAM, BlockManagerId(1, wasaypc.localdomain, 37173, None)
+26/12/05 12:25:31 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.255.255.254:48554) with ID 2,  ResourceProfileId 0
+26/12/05 12:25:31 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.8
+26/12/05 12:25:31 INFO BlockManagerMasterEndpoint: Registering block manager wasaypc.localdomain:38605 with 1048.8 MiB RAM, BlockManagerId(2, wasaypc.localdomain, 38605, None)
+
+======================================================================
+1. Train / validation / test split
+======================================================================
+Train      : 19,998,957  (fit 17,998,466 + validation 2,000,491)
+Test       : 5,001,138
+
+======================================================================
+2. Baselines on the test set
+======================================================================
+Predict global mean (3.534) : RMSE 1.0610
+Predict movie average            : RMSE 0.9604
+
+======================================================================
+3. Hyperparameter search (trained on fit split, scored on validation)
+======================================================================
+  rank=10  regParam=0.05  validation RMSE=0.7945  (122 s)
+  rank=10  regParam=0.1   validation RMSE=0.8068  (106 s)
+  rank=20  regParam=0.1   validation RMSE=0.8038  (172 s)
+Best: rank=10 regParam=0.05 (validation RMSE 0.7945)
+
+======================================================================
+4. Final model on the full training split, evaluated on test
+======================================================================
+Training time          : 119 s
+Test ratings predicted : 4,998,411 of 5,001,138 (2,727 dropped: movie/user unseen in training = cold start)
+ALS RMSE               : 0.7927   (clipped to 0.5-5.0: 0.7925)
+ALS MAE                : 0.6108
+vs global-mean baseline: RMSE 1.0610  -> 25.3% lower error
+vs movie-avg baseline  : RMSE 0.9604  -> 17.5% lower error
+
+======================================================================
+4b. Test RMSE by movie popularity (training ratings per movie)
+======================================================================
+     bucket  test_ratings   rmse
+1. under 10         25269 1.0654
+   2. 10-99        101896 0.8693
+ 3. 100-999        555351 0.7963
+   4. 1000+       4315895 0.7885
+Model saved -> hdfs:///bda_project/movielens/models/als_best
+
+======================================================================
+5. Top-10 recommendations per user (unseen movies with >= 50 ratings)
+======================================================================
+26/12/05 12:42:16 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_11 !
+26/12/05 12:42:16 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_7 !
+26/12/05 12:42:16 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_8 !
+26/12/05 12:42:16 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_33 !
+26/12/05 12:42:16 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_29 !
+26/12/05 12:42:16 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_15 !
+26/12/05 12:42:16 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_36 !
+26/12/05 12:42:16 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_1 !
+26/12/05 12:42:16 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_3 !
+26/12/05 12:42:16 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_17 !
+26/12/05 12:42:16 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_1 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_5 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_4 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_8 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_1 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_44 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_9 !
+26/12/05 12:42:16 ERROR TransportClient: Failed to send RPC RPC 6136165745040325289 to /10.255.255.254:59370: io.netty.channel.StacklessClosedChannelException
+io.netty.channel.StacklessClosedChannelException
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.write(Object, ChannelPromise)(Unknown Source)
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_12 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_21 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_11 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_11 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_36_3 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_34 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_18 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_8 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_10 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_13 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_9 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_18 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_4 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_16 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_6 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_13 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_1 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_17 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_0 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_30 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_8_3 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_22_1 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_7 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_19 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_13 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_18 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_49_0 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_14 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_6 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_0 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_11 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_45 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_2 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_13 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_19 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_49_2 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_22_3 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_8_1 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_15 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_26 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_9 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_11 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_17 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_5 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_17 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_15 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_14 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_22 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_13 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_13 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_17 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_3 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_3 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_36_1 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_7 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_3 !
+26/12/05 12:42:17 WARN YarnSchedulerBackend$YarnSchedulerEndpoint: Attempted to get executor loss reason for executor id 1 at RPC address 10.255.255.254:48536, but got no response. Marking as agent lost.
+java.io.IOException: Failed to send RPC RPC 6136165745040325289 to /10.255.255.254:59370: io.netty.channel.StacklessClosedChannelException
+	at org.apache.spark.network.client.TransportClient$RpcChannelListener.handleFailure(TransportClient.java:395)
+	at org.apache.spark.network.client.TransportClient$StdChannelListener.operationComplete(TransportClient.java:372)
+	at io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:590)
+	at io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:557)
+	at io.netty.util.concurrent.DefaultPromise.notifyListeners(DefaultPromise.java:492)
+	at io.netty.util.concurrent.DefaultPromise.setValue0(DefaultPromise.java:636)
+	at io.netty.util.concurrent.DefaultPromise.setFailure0(DefaultPromise.java:629)
+	at io.netty.util.concurrent.DefaultPromise.tryFailure(DefaultPromise.java:118)
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.safeSetFailure(AbstractChannel.java:999)
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.write(AbstractChannel.java:860)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.write(DefaultChannelPipeline.java:1367)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWrite0(AbstractChannelHandlerContext.java:877)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeWriteAndFlush(AbstractChannelHandlerContext.java:940)
+	at io.netty.channel.AbstractChannelHandlerContext$WriteTask.run(AbstractChannelHandlerContext.java:1247)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:174)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:167)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:470)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:569)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+Caused by: io.netty.channel.StacklessClosedChannelException
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.write(Object, ChannelPromise)(Unknown Source)
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_7 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_11 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_40 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_9 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_5 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_1 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_4 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_6 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_8_4 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_25 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_15 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_18 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_3 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_17 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_15 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_42 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_19 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_37 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_4 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_2 !
+26/12/05 12:42:17 ERROR TransportClient: Failed to send RPC RPC 6878423608979459478 to /10.255.255.254:59370: io.netty.channel.StacklessClosedChannelException
+io.netty.channel.StacklessClosedChannelException
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.write(Object, ChannelPromise)(Unknown Source)
+26/12/05 12:42:17 WARN YarnSchedulerBackend$YarnSchedulerEndpoint: Attempted to get executor loss reason for executor id 2 at RPC address 10.255.255.254:48554, but got no response. Marking as agent lost.
+java.io.IOException: Failed to send RPC RPC 6878423608979459478 to /10.255.255.254:59370: io.netty.channel.StacklessClosedChannelException
+	at org.apache.spark.network.client.TransportClient$RpcChannelListener.handleFailure(TransportClient.java:395)
+	at org.apache.spark.network.client.TransportClient$StdChannelListener.operationComplete(TransportClient.java:372)
+	at io.netty.util.concurrent.DefaultPromise.notifyListener0(DefaultPromise.java:590)
+	at io.netty.util.concurrent.DefaultPromise.notifyListenersNow(DefaultPromise.java:557)
+	at io.netty.util.concurrent.DefaultPromise.access$200(DefaultPromise.java:35)
+	at io.netty.util.concurrent.DefaultPromise$1.run(DefaultPromise.java:503)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:174)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:167)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:470)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:569)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+Caused by: io.netty.channel.StacklessClosedChannelException
+	at io.netty.channel.AbstractChannel$AbstractUnsafe.write(Object, ChannelPromise)(Unknown Source)
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_35 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_2 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_36_2 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_46 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_7 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_49_3 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_14 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_49_4 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_0 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_24 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_12 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_16 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_8 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_12 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_1 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_2 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_5 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_4 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_12 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_3 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_6 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_10 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_17 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_15 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_43 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_12 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_23 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_16 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_14 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_19 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_5 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_9 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_1 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_22_4 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_10 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_20 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_7 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_22_0 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_16 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_5 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_5 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_11 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_9 !
+26/12/05 12:42:17 ERROR YarnScheduler: Lost executor 1 on wasaypc.localdomain: Executor Process Lost
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_36_4 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_0 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_2 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_6 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_22_2 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_8 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_6 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_14 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_939_18 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_14 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_9 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_12 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_16 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_8 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_8 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_10 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_16 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_19 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_0 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_32 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_38 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_41 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_39 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_31 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_0 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_19 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_18 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_4 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_19 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_49_1 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_47 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_7 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_3 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_18 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_36_0 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_10 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_4 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_16 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1026_10 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_27 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_15 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_8_2 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_14 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_6 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_695_10 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1031_2 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_28 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_13 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1051_0 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_8_0 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_787_12 !
+26/12/05 12:42:17 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_782_2 !
+26/12/05 12:42:17 WARN TaskSetManager: Lost task 260.0 in stage 707.0 (TID 3186) (wasaypc.localdomain executor 1): ExecutorLostFailure (executor 1 exited caused by one of the running tasks) Reason: Executor Process Lost
+26/12/05 12:42:17 WARN TaskSetManager: Lost task 239.0 in stage 707.0 (TID 3185) (wasaypc.localdomain executor 1): ExecutorLostFailure (executor 1 exited caused by one of the running tasks) Reason: Executor Process Lost
+26/12/05 12:42:17 ERROR YarnScheduler: Lost executor 2 on wasaypc.localdomain: Executor Process Lost
+26/12/05 12:42:17 WARN TaskSetManager: Lost task 218.0 in stage 707.0 (TID 3184) (wasaypc.localdomain executor 2): ExecutorLostFailure (executor 2 exited caused by one of the running tasks) Reason: Executor Process Lost
+26/12/05 12:42:17 WARN TaskSetManager: Lost task 217.0 in stage 707.0 (TID 3183) (wasaypc.localdomain executor 2): ExecutorLostFailure (executor 2 exited caused by one of the running tasks) Reason: Executor Process Lost
