@@ -1,4 +1,4 @@
-# Movie Rating Analytics and Recommendation on MovieLens 25M
+’‘# Movie Rating Analytics and Recommendation on MovieLens 25M
 
 **Course:** CS-323 / CS323L Big Data Analytics, Air University Multan Campus
 **Instructor:** Mr. Abdul Ghani
@@ -6,7 +6,9 @@
 
 | Name | Registration No. | Role | Contribution (stages) |
 |------|------------------|------|-----------------------|
-| _<your name>_ | _<reg no>_ | Individual | Stages 1–9 (all) |
+| Abdul Wasay Sial | 233511 | **Group leader** | Stage 1 problem framing, Stage 2 HDFS ingestion, Stage 6 MLlib models (classification + ALS), Stage 9 integration |
+| Faseeh Anjum | 233583 | Member | Stage 3 Spark cleaning (DataFrame + RDD), Stage 4 Spark SQL + HiveQL queries |
+| Ahsan Ali | 233569 | Member | Stage 5 MongoDB, Stage 7 FP-Growth, Stage 8 dashboard |
 
 ---
 
